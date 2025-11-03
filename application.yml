@@ -1,0 +1,18 @@
+spring:
+  cloud:
+    config:
+      name: global-config
+  main:
+    web-application-type: reactive
+
+logging:
+  level:
+    root: INFO
+  file:
+    name: logs/application.log
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

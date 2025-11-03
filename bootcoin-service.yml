@@ -1,0 +1,19 @@
+server:
+  port: 8098
+
+spring:
+  application:
+    name: bootcoin-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/bootcoindb
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+kafka:
+  bootstrap-servers: localhost:9092
+  topics:
+    bootcoin-trades: bootcoin-trades

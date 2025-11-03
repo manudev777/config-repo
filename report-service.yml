@@ -1,0 +1,14 @@
+server:
+  port: 8096
+
+spring:
+  application:
+    name: report-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/reportdb
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka

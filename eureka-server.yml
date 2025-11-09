@@ -6,8 +6,19 @@ spring:
     name: eureka-server
 
 eureka:
+  instance:
+    hostname: localhost
   client:
-    register-with-eureka: false
-    fetch-registry: false
+    register-with-eureka: false        # el servidor no se registra a sí mismo
+    fetch-registry: false              # no necesita descargar el registro
   server:
-    enable-self-preservation: false
+    enable-self-preservation: false    # para testing local; en prod evalúa true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,env,beans
+  endpoint:
+    health:
+      show-details: always
